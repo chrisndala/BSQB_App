@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App-level styles */
+:root{
+  --radius: 12px;
+}
+
+.container-max { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+.card { @apply bg-white/80 backdrop-blur-md rounded-xl shadow-sm ring-1 ring-slate-200; }
+.btn { @apply inline-flex items-center gap-2 rounded-lg px-4 py-2 font-medium transition; }
+.btn-primary { @apply btn bg-primary text-white hover:bg-indigo-900; }
+.btn-secondary { @apply btn border border-slate-300 hover:bg-slate-50; }
+.link { @apply text-primary hover:text-indigo-900 underline-offset-2 hover:underline; }
